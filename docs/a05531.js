@@ -1,0 +1,28 @@
+var a05531 =
+[
+    [ "AmmoCount", "a05531.html#a8e5ce53fd65de97d69f3e9d86835d140", null ],
+    [ "AmmoRecoveryOdds", "a05531.html#adfda25b4fc75c459937e65777802a8db", null ],
+    [ "AmmoRefillCode", "a05531.html#a861f249ee1aa40cfc148484f4675a7b9", null ],
+    [ "AmmoType", "a05531.html#a2dca368b84802126013f6d4fc7684442", null ],
+    [ "CloseDmgMultiplier", "a05531.html#a752648751391c7bf4b9aa2706d33f2d2", null ],
+    [ "CloseOddsModifier", "a05531.html#aaa52b70e4e37aa7ae5ee266a97d1eac2", null ],
+    [ "EmptyVal", "a05531.html#a96fd65f77b963b7d09269dd046cc2163", null ],
+    [ "FarDmgMultiplier", "a05531.html#a47a449abb359caf2d1b078731737f55e", null ],
+    [ "FarOddsModifier", "a05531.html#abeadfb3c6353ee476bed2159b584af42", null ],
+    [ "MarcosArticleType", "a05531.html#a258f39c7215f20704fb6aead0f829471", null ],
+    [ "MarcosDice", "a05531.html#a852486ca3da106a40c233bf53193fe39", null ],
+    [ "MarcosIsPlural", "a05531.html#ad5a1662f99d97fc610023cd816ad207f", null ],
+    [ "MarcosName", "a05531.html#ad41d73375c5cb8eb5c987d5af80c8c35", null ],
+    [ "MarcosNumHands", "a05531.html#a21f08b1b2e65471ab2dc36e91cb4084b", null ],
+    [ "MarcosPluralType", "a05531.html#a4672dad3715d7b3ab7e2eb0ba0060a18", null ],
+    [ "MarcosPrice", "a05531.html#adcc009bea0ad9bcd33235303daca2ba5", null ],
+    [ "MarcosSides", "a05531.html#a1c23e27c295745157f5c98f9f9afbb3e", null ],
+    [ "MaxAmmoCount", "a05531.html#a6d7359b033b85787d7128ec09ae4ff3b", null ],
+    [ "MaxRange", "a05531.html#a591ad5caf2944a3d884bc300645cbf3c", null ],
+    [ "MaxValue", "a05531.html#a592873a151d6854284b5f9e28a2a3e32", null ],
+    [ "MinRange", "a05531.html#a90736a7546c6eda2e3c1ca7059316819", null ],
+    [ "MinValue", "a05531.html#a4b91046c3623f774f69d54ff2cbb6b6a", null ],
+    [ "Name", "a05531.html#a51dd3cec2a21875b2255801226cfa7e3", null ],
+    [ "OptimalMax", "a05531.html#aefd5a4d04c4206df16abe3d92c8a8fd1", null ],
+    [ "OptimalMin", "a05531.html#ae562e5a36fc6ff7040b86e5819b2124f", null ]
+];

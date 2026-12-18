@@ -1,0 +1,25 @@
+var a07655 =
+[
+    [ "SettingsCommand", "a07655.html#a7e770948990cf95e3795c7d300e4305d", null ],
+    [ "ExecuteForPlayer", "a07655.html#aa0b5c1a0a255ae5d9d7a9b2aca56f352", null ],
+    [ "EnhancedCombat", "a07655.html#a8900a12d60e35281da0e8bc011cd37ba", null ],
+    [ "EnhancedCombatCommandList", "a07655.html#a9e94cdb2afda38cc93a059e1c90418f9", null ],
+    [ "EnhancedParser", "a07655.html#aaf657e3a105566cb7fa9840d165a0611", null ],
+    [ "InteractiveFiction", "a07655.html#ac21b8e61e80835b396ce42286c07aa25", null ],
+    [ "IobjPronounAffinity", "a07655.html#a7320cc1aaef47c545ddd2c06f13f8027", null ],
+    [ "MatureContent", "a07655.html#aaa470744693c6779318d4b5dbbf3f049", null ],
+    [ "OrigEnhancedCombat", "a07655.html#ad07ed7a23ad4a60afe93cfd23628ffe3", null ],
+    [ "PauseCombatActions", "a07655.html#a027d8e65fb3b4ecbbe6224731656981a", null ],
+    [ "PauseCombatMs", "a07655.html#a81c82185cc834a6521acc797db6d43b9", null ],
+    [ "ResetMonsterList", "a07655.html#a06ef4d46a9374c5e78be36f2f43f33f5", null ],
+    [ "ShowAmmoCounts", "a07655.html#a093857382d87de1a669e773353ecfc13", null ],
+    [ "ShowFulfillMessages", "a07655.html#afab26c8d1d6a7eb1cba92548d581fbf6", null ],
+    [ "ShowPreInputMap", "a07655.html#a2dd35e2c5b59e46f1be091016317d4f9", null ],
+    [ "ShowPronounChanges", "a07655.html#a8c5151fdd7b9fc49b8cc06f1f83e893f", null ],
+    [ "ShowRangeBands", "a07655.html#a9eca1cdfb6c50b11c7e98c378f50323e", null ],
+    [ "ShowRanges", "a07655.html#a574413297b4c967013c0c5753544cabe", null ],
+    [ "VerboseArtifacts", "a07655.html#a89249412a1d135454c9c6eef62b9c129", null ],
+    [ "VerboseMonsters", "a07655.html#ac6f18509a01b9fcab000c9417076fb22", null ],
+    [ "VerboseNames", "a07655.html#a898bbd2d8cc9d96f93bdaad9fa819773", null ],
+    [ "VerboseRooms", "a07655.html#acf8702464425e39bc61e899c83412911", null ]
+];

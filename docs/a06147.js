@@ -1,0 +1,27 @@
+var a06147 =
+[
+    [ "DdProcessArgv", "a06147.html#abd4ce703ad1bba294b11d826755e8391", null ],
+    [ "IsAdventureFilesetLoaded", "a06147.html#ac65d9c1e3749f456a5cc2462bce73b1b", null ],
+    [ "IsCharacterInventoryLoaded", "a06147.html#a40f63eb1bc0ea5cc8e8c44f7bcba147f", null ],
+    [ "Argv", "a06147.html#aae8f3fe385d9a86e869e8ff21c86b239", null ],
+    [ "ArtifactsModified", "a06147.html#ae664b76ab7d8cd726425262a4089f6cf", null ],
+    [ "BortCommand", "a06147.html#a3d20ab96daf0e142d97825ff3bf42ef8", null ],
+    [ "Buf", "a06147.html#add6bf28c2bd16035db424c05e53c54af", null ],
+    [ "CharactersModified", "a06147.html#a00580bc6c675d30e20347513ffc4266d", null ],
+    [ "CharArtsModified", "a06147.html#ac175fa3229e8e618cb6f7c3698d4b75c", null ],
+    [ "Config", "a06147.html#a83183e105ec4c72674f5b7430b190c6b", null ],
+    [ "ConfigFileName", "a06147.html#a6bbeb9554f20a73f0086246d6c1d4e98", null ],
+    [ "ConfigsModified", "a06147.html#a45e5abcdb78d5950776121948b44bcce", null ],
+    [ "DdMenu", "a06147.html#a80236104af2c205ebe5cd3d266685570", null ],
+    [ "DdSuppressPostInputSleep", "a06147.html#a35f90ab75af003faefeca61fe6ebd47e", null ],
+    [ "EffectsModified", "a06147.html#a408626df3f050f94a795af3e9b958585", null ],
+    [ "FilesetsModified", "a06147.html#ab4cab35f5bdb4bb3e1c8b9b54b3495f4", null ],
+    [ "HintsModified", "a06147.html#a20acf0ff6811ab54bea65333be741103", null ],
+    [ "Menu", "a06147.html#a4631dd2d4abae0f4794e8d6e163cbce2", null ],
+    [ "Module", "a06147.html#ab2b691a704ba154adc43e31ba40e0960", null ],
+    [ "ModulesModified", "a06147.html#a3a1881966bf9084f6891ec699c10a110", null ],
+    [ "MonstersModified", "a06147.html#a79576785f8c9f6d62be4a8f03ab87999", null ],
+    [ "RoomsModified", "a06147.html#a3a694bc0735d8a90522a17c292869023", null ],
+    [ "WordWrapCurrColumn", "a06147.html#ae34710d846e41af41daebeb7ad5ceea7", null ],
+    [ "WordWrapLastChar", "a06147.html#a7c681c4e16f5f66baa0a3bc98ddbece2", null ]
+];
